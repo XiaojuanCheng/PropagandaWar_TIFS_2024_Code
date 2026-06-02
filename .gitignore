@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets and large binaries (not redistributed — see README)
+data/
+*.mtx
+*.edges
+*.edgelist
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Generated experiment outputs and figures
+result/
+*.csv
+*.pdf
+*.png
+*.eps
+*.svg
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
